@@ -2,7 +2,7 @@
 
 <h1 align="center">Hi 👋, I'm Amisha Ninawe</h1>
 <h3 align="center">
-📊 Aspiring Data Analyst | 💻 Web Developer | 🇮🇳 India
+📊 Data Analyst | 💻 Web Developer | 🇮🇳 India
 </h3>
 
 <img align="right" alt="coding" width="360"
@@ -15,7 +15,7 @@ src="https://mir-s3-cdn-cf.behance.net/project_modules/disp/601014116770475.6068
 
 <h3>👩‍💻Professional Summary</h3>
 
-Aspiring Data Analyst with a background in web development. Skilled in SQL, Power BI, Python, and Excel for data analysis and visualization. Also experienced in building full-stack applications using Java, PHP, and Android.
+Data Analyst with a background in web development. Skilled in SQL, Power BI, Python, and Excel for data analysis and visualization. Also experienced in building full-stack applications using Java, PHP, and Android.
 
 <h3>🎯Current Focus</h3>
 
@@ -49,7 +49,7 @@ Aspiring Data Analyst with a background in web development. Skilled in SQL, Powe
 
 - 📧 Email: **amishaninawe971@gmail.com**
 - 📄 Resume:  
-  (https://drive.google.com/file/d/1l0h23lvSBl56b3H6x3dxSZInzb1jEZcg/view?usp=sharing)
+  (https://drive.google.com/file/d/118ZDNke2ZC9xbTsu8fkSisENrXsmuZ2q/view?usp=sharing)
 
 <h3>🌐Connect with Me</h3>
 
