@@ -49,9 +49,9 @@ Data Analyst with a background in web development. Skilled in SQL, Power BI, Pyt
 
 - 📧 Email: **amishaninawe971@gmail.com**
 - 📄 Resume:  
-  (https://drive.google.com/file/d/1xy4JoDXXZ_75aBocRaAfRBy_5HX44kZF/view?usp=sharing)
-
-<h3>🌐Connect with Me</h3>
+  (https://drive.google.com/file/d/12D7z2zKbtEknkBE_8NcCs54z5-5Jk9ze/view?usp=sharing)
+  
+  <h3>🌐Connect with Me</h3>
 
 <p align="left">
   <a href="https://linkedin.com/in/amisha-ninawe" target="_blank">
